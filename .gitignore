@@ -1,0 +1,16 @@
+# Local builds and runtime dependencies
+/RouteOptimizer
+/route_tests
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+/build/
+/fonts/*.ttf
+
+# Local editor settings
+.vscode/
+.idea/
+.vs/
+.DS_Store
